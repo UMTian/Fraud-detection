@@ -1,0 +1,4 @@
+2025-08-28 16:30:42,723 - production_fraud_detector - WARNING - MaxMind license key not provided
+2025-08-28 16:30:42,723 - production_fraud_detector - INFO - Production fraud detector initialized successfully
+2025-08-28 16:30:42,885 - tensorflow - WARNING - From H:\AI Projects\Online Payment Fraud\python_project\venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
